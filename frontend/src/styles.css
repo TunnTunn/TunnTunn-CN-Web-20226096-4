@@ -1,0 +1,96 @@
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f6fa;
+  color: #1f2933;
+}
+body {
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.brand {
+  font-weight: 700;
+  color: #1a56db;
+  text-decoration: none;
+}
+.nav-link {
+  margin-left: 12px;
+  text-decoration: none;
+  color: #1f2933;
+}
+.layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+.panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.card label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+.card input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th, .table td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+}
+.btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.primary { background: #1a56db; color: #fff; }
+.secondary { background: #e0e7ff; color: #1a56db; }
+.danger { background: #fee2e2; color: #b91c1c; }
+.controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.controls input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
